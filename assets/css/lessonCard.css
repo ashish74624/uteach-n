@@ -1,0 +1,89 @@
+:root {
+ 
+  --lc-space-4:   1rem;
+  --lc-space-6:   1.5rem;
+  --lc-space-8:   2rem;
+  --lc-space-12:  3rem;
+  --lc-space-20:  5rem;
+  --lc-space-36: 9rem;
+  --lc-space-52:  13rem;
+  --lc-space-64: 16rem;
+  --lc-space-80:  20rem;
+
+  --lc-blob-h-base:   24rem;   
+  --lc-blob-h-md:     28rem;  
+  --lc-blob-mt-md:    3rem;    
+  --lc-cards-min-h:   14.5rem; 
+  --lc-video-w-md:    85%;
+  --lc-root-w-lg:     43.75rem;
+  --lc-blob-pull:    -5rem;   
+
+  --lc-shadow:        0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.08);
+  --lc-gap:           var(--lc-space-4);
+  --lc-card-px:       var(--lc-space-4);
+}
+
+.lesson-cards {
+  position: relative;
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson-cards__blob-wrap {
+}
+
+.lesson-cards__blob {
+  margin-left: var(--lc-blob-pull);
+  height: var(--lc-blob-h-base);
+  object-fit: contain;
+  width: 100%;
+}
+
+.lesson-cards__video-wrap {
+  box-shadow: var(--lc-shadow);
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  align-self: flex-end;
+}
+
+.lesson-cards__cards-row {
+  position: absolute;
+  top: 9rem;
+  min-height: var(--lc-cards-min-h);
+  height: max-content;
+  padding-top: var(--lc-space-8);
+  padding-bottom: var(--lc-space-8);
+  width: 100%;
+  overflow: auto;
+  display: flex;
+  gap: var(--lc-gap);
+  padding-left: var(--lc-card-px);
+  padding-right: var(--lc-card-px);
+}
+
+@media (min-width: 768px) {
+  .lesson-cards__blob {
+    height: var(--lc-blob-h-md);
+    margin-top: var(--lc-blob-mt-md);
+  }
+
+  .lesson-cards__video-wrap {
+    width: var(--lc-video-w-md);
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .lesson-cards__cards-row {
+    top: var(--lc-space-80);
+  }
+}
+
+@media (min-width: 1024px) {
+  .lesson-cards {
+    width: var(--lc-root-w-lg);
+  }
+}

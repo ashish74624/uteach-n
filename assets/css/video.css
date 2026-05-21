@@ -1,0 +1,73 @@
+
+.video-card {
+
+
+  --vc-red: #ef4444;
+  --vc-yellow: #f59e0b;
+  --vc-green: #22c55e;
+
+  --vc-space-sm: 8px;
+  --vc-space-md: 16px;
+
+  --vc-dot-size: 12px;
+  --vc-radius: 16px;
+
+  --vc-height-mobile: 208px;
+  --vc-height-md: 400px;
+  width: 100%;
+
+  border-radius: var(--vc-radius);
+  overflow: hidden;
+}
+
+.video-card__header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-off-white);
+  padding: var(--vc-space-sm) var(--vc-space-md);
+}
+
+.video-card__dots {
+  display: flex;
+  gap: var(--vc-space-sm);
+}
+
+.dot {
+  width: var(--vc-dot-size);
+  height: var(--vc-dot-size);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot--red {
+  background-color: var(--vc-red);
+}
+
+.dot--yellow {
+  background-color: var(--vc-yellow);
+}
+
+.dot--green {
+  background-color: var(--vc-green);
+}
+
+.video-card__media {
+  width: 100%;
+  height: var(--vc-height-mobile);
+}
+
+.video-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .video-card__media {
+    height: var(--vc-height-md);
+  }
+}

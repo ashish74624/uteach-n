@@ -1,0 +1,165 @@
+:root {
+  --trust-text-base: 144px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-light),
+    var(--color-white)
+  );
+  overflow: hidden;
+}
+
+.hero-container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.hero-title {
+  font-size: var(--text-hero);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+}
+
+.hero-description {
+  font-size: var(--text-md);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+}
+
+.highlight {
+  position: relative;
+  display: inline-block;
+}
+
+.highlight-underline {
+  position: absolute;
+  left: 0;
+  bottom: -16px;
+  width: 100%;
+  height: 24px;
+  pointer-events: none;
+}
+
+.hero-actions {
+  justify-content: start;
+  flex-direction: row;
+  display: flex;
+
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  width: 153px;
+  height: 48px;
+  background: var(--color-accent) !important;
+  color: white;
+  border: none;
+  font-size:19px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background: transparent;
+  border: none;
+  color: var(--color-blue);
+  font-size:16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.hero-trust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-md);
+  text-align: start;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.trust-text {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  width: var(--trust-text-base);
+}
+
+.trust-logos {
+  display: flex;
+  gap: var(--space-2xl);
+}
+
+.trust-logo {
+  width: 32px;
+  height: 32px;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .btn-primary {
+    width: 240px;
+    height: 64px;
+  }
+  .hero-actions {
+    justify-content: start;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    width: 95%;
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .hero-trust {
+    flex-direction: column;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .trust-text {
+    width: 100%;
+  }
+}

@@ -1,0 +1,115 @@
+.browser {
+  --_shadow:        0 25px 50px -12px rgba(0,0,0,.25);
+
+
+  --_dot-size:      0.75rem;
+  --_dot-red:       #ef4444;
+  --_dot-yellow:    #eab308;
+  --_dot-green:     #22c55e;
+
+  --_url-w:         60%;
+  --_url-pill-r:    0.5rem;
+  --_url-pill-px:   0.75rem;
+  --_url-pill-py:   0.5rem;
+  --_url-max-w:     28rem;
+
+  --_nav-fs:        1.875rem;
+
+  --_vp-from:       #bfdbfe;
+  --_vp-via:        #e9d5ff;
+  --_vp-to:         #fbcfe8;
+
+  width: var(--browser-width);
+  margin-left: auto;
+  margin-right: auto;
+  min-height: var(--browser-min-h);
+  max-height: var(--browser-max-h);
+  background-color: #f3f4f6;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--_shadow);
+}
+
+.browser__bar {
+  background-color: var(--color-border);
+  border-bottom: 1px solid var(--color-off-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.browser__dots {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.browser__dot {
+  width: var(--_dot-size);
+  height: var(--_dot-size);
+  border-radius: 50%;
+}
+
+.browser__dot--red    { background-color: var(--_dot-red);    }
+.browser__dot--yellow { background-color: var(--_dot-yellow); }
+.browser__dot--green  { background-color: var(--_dot-green);  }
+
+.browser__url-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--_url-w);
+  padding: 0.5rem var(--space-md);
+  background-color: var(--color-border);
+}
+
+.browser__url {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: var(--_url-max-w);
+  background-color: var(--color-off-white);
+  border-radius: var(--_url-pill-r);
+  padding: var(--_url-pill-py) var(--_url-pill-px);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.browser__nav {
+  display: flex;
+  gap: var(--space-xs);
+  font-size: var(--_nav-fs);
+  font-weight: 700;
+  padding-right: var(--space-md);
+}
+
+.browser__nav-icon--muted { color: var(--color-muted-secondary); }
+
+.browser__viewport {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom right,
+    var(--_vp-from),
+    var(--_vp-via),
+    var(--_vp-to)
+  );
+}
+
+@media (min-width: 1024px) {
+  .browser { --browser-width: 75%; }
+}
+
+/* new */
+.browser__nav-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

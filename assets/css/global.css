@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+html {
+  font-family: 'Roboto', sans-serif;
+}
+
+body{
+  margin:0
+}
+
+:root {
+  /* final */
+  --color-bg: #facc15;
+  --color-accent: #ea580c;
+  --color-primary: #0e172b;
+  --color-border: #e5e7eb;
+  --color-bg-light: #f9fafb;
+  --color-white: #ffffff;
+  --color-text-muted: #475569;
+  --color-blue: #3b82f6;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4b5563;
+  --color-text-tertiary: #374151;
+  --color-text-card: #0f172a;
+  --color-accent-secondary: #1d4ed8;
+  --_link-color: #2563eb;
+  --color-muted-primary: #1f2937;
+  --color-muted-secondary: #6b7280;
+  --color-off-white: #d1d5db;
+  --color-bg-section: #f1f5f9;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 36px;
+  --text-4xl: 48px;
+  --text-hero: 56px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  --icon-sm: 48px;
+  --icon-md: 64px;
+  --browser-width: 90%;
+  --browser-min-h: 240px;
+  --browser-max-h: 40rem;
+
+
+  --feature-max-width: 80rem;
+  --feature-visual-height: 33.75rem;
+
+  --lesson-card-min-h: 14.5rem;
+
+  --avatar-circle: 5rem;
+}
+
+.parent {
+  background-color: white;
+  overflow: hidden;
+}
