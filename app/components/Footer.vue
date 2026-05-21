@@ -1,80 +1,75 @@
 <script setup lang="ts">
-import { Fa6ArrowRightLong } from 'vue-icons-plus/fa6'
-import '../../assets/css/footer.css'
+import { Fa6ArrowRightLong } from "vue-icons-plus/fa6";
+import "../../assets/css/footer.css";
 
 interface FooterLink {
-  t: string
-  beta?: boolean
-  isLink?: boolean
+  t: string;
+  beta?: boolean;
+  isLink?: boolean;
 }
 
 interface FooterSection {
-  title: string
-  items: FooterLink[]
+  title: string;
+  items: FooterLink[];
 }
 
 const footerItems: FooterSection[] = [
   {
-    title: 'Product',
+    title: "Product",
     items: [
-      { t: 'Pricing' },
-      { t: 'Overview' },
-      { t: 'Browser' },
-      { t: 'Accessibility', beta: true },
+      { t: "Pricing" },
+      { t: "Overview" },
+      { t: "Browser" },
+      { t: "Accessibility", beta: true },
     ],
   },
   {
-    title: 'Solutions',
+    title: "Solutions",
     items: [
-      { t: 'Brainstorming' },
-      { t: 'Ideation' },
-      { t: 'Wireframing' },
-      { t: 'Research' },
+      { t: "Brainstorming" },
+      { t: "Ideation" },
+      { t: "Wireframing" },
+      { t: "Research" },
     ],
   },
   {
-    title: 'Resources',
+    title: "Resources",
     items: [
-      { t: 'Help Center' },
-      { t: 'Blog' },
-      { t: 'Tutorials' },
-      { t: 'FAQs' },
+      { t: "Help Center" },
+      { t: "Blog" },
+      { t: "Tutorials" },
+      { t: "FAQs" },
     ],
   },
   {
-    title: 'Support',
+    title: "Support",
     items: [
-      { t: 'Contact Us' },
-      { t: 'Developers' },
-      { t: 'Documentation' },
-      { t: 'Integration' },
+      { t: "Contact Us" },
+      { t: "Developers" },
+      { t: "Documentation" },
+      { t: "Integration" },
     ],
   },
   {
-    title: 'Company',
+    title: "Company",
     items: [
-      { t: 'About' },
-      { t: 'Press' },
-      { t: 'Events' },
-      { t: 'Request Demo', isLink: true },
+      { t: "About" },
+      { t: "Press" },
+      { t: "Events" },
+      { t: "Request Demo", isLink: true },
     ],
   },
-]
+];
 
-const bottomLinks = ['Terms', 'Privacy', 'Contact']
+const bottomLinks = ["Terms", "Privacy", "Contact"];
 </script>
 
 <template>
   <footer class="footer">
     <div class="footer__container">
-
       <div class="footer__top">
-
         <div class="footer__logo">
-          <img
-            src="/logo2.png"
-            alt="Teach logo"
-          />
+          <img src="/logo2.png" alt="Teach logo" />
 
           <h2 class="footer__title">teach</h2>
         </div>
@@ -85,22 +80,13 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
           class="footer__col"
           :aria-label="section.title"
         >
-
           <h3 class="footer__heading">
             {{ section.title }}
           </h3>
 
           <ul class="footer__list">
-
-            <li
-              v-for="(item, itemIndex) in section.items"
-              :key="itemIndex"
-            >
-
-              <a
-                href="#"
-                class="footer__link"
-              >
+            <li v-for="(item, itemIndex) in section.items" :key="itemIndex">
+              <a href="/" class="footer__link">
                 {{ item.t }}
 
                 <Fa6ArrowRightLong
@@ -116,52 +102,33 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
                 >
                   BETA
                 </span>
-
               </a>
-
             </li>
-
           </ul>
-
         </nav>
-
       </div>
 
       <div class="footer__bottom">
-
-        <p class="footer__copyright">
-          uteach © 2023. All rights reserved.
-        </p>
+        <p class="footer__copyright">uteach © 2023. All rights reserved.</p>
 
         <div class="footer__bottom-right">
-
-          <nav
-            class="footer__links"
-            aria-label="Legal and contact links"
-          >
-
+          <nav class="footer__links" aria-label="Legal and contact links">
             <a
               v-for="label in bottomLinks"
               :key="label"
-              href="#"
+              href="/"
               class="footer__small-link"
             >
               {{ label }}
             </a>
-
           </nav>
 
-          <div
-            class="footer__actions"
-            aria-label="Footer settings"
-          >
-
+          <div class="footer__actions" aria-label="Footer settings">
             <button
               type="button"
               class="footer__action-btn"
               aria-label="Select language"
             >
-
               <svg
                 width="15"
                 height="15"
@@ -175,11 +142,12 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
               >
                 <circle cx="12" cy="12" r="10" />
                 <line x1="2" y1="12" x2="22" y2="12" />
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                />
               </svg>
 
               EN
-
             </button>
 
             <button
@@ -187,7 +155,6 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
               class="footer__action-btn"
               aria-label="Select currency"
             >
-
               <svg
                 width="14"
                 height="14"
@@ -207,7 +174,6 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
               </svg>
 
               EUR
-
             </button>
 
             <button
@@ -215,7 +181,6 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
               aria-label="Accessibility options"
               class="footer__icon-btn"
             >
-
               <svg
                 width="18"
                 height="18"
@@ -234,9 +199,7 @@ const bottomLinks = ['Terms', 'Privacy', 'Contact']
                 <path d="M9 12l-1 5" />
                 <path d="M15 12l1 5" />
               </svg>
-
             </button>
-
           </div>
         </div>
       </div>
