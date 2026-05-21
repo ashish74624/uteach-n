@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import '../../assets/css/testimonials.css'
-import TestimonialCard from './TestimonialCard.vue'
 
 import {
   Io5ArrowBackCircleOutline,

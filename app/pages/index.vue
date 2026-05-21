@@ -23,7 +23,7 @@ import '../../assets/css/global.css'
 
       <Testimonial />
 
-      <Features />
+      <Feature />
 
       <Cta />
 

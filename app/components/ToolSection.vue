@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import BrowserTab from './BrowserTab.vue'
 import '../../assets/css/tool-section.css'
 
 const items = [

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import LessonCards from './LessonCards.vue'
 import { Fa6ArrowRightLong } from 'vue-icons-plus/fa6'
 import '../../assets/css/allInOne.css'
 

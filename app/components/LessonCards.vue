@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import VideoCard from './VideoCard.vue'
-import Card from './Card.vue'
 import '../../assets/css/lessonCard.css'
 
 interface Lesson {
